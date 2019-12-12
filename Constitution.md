@@ -55,7 +55,13 @@ To start with, validators of LikeCoin chain include [National Taipei University 
 ### Token issuance
 When _LikeCoin_ was first introduced in 2017, it was an “ERC-20 token” issued on Ethereum blockchain. To distinguish from the new standard used in Liker Land, the legacy token will be stated explicitly as LikeCoin ERC-20 while the new token referred as LikeCoin token or simply LikeCoin.
 
-Following the original LikeCoin whitepaper, there will be up to 2bil LikeCoin in the long run. The LikeCoin is assigned to Token Sale Pool (360,538,485), Ecosystem Development Pool (439,461,515), Team Pool (200mil), and Creators Pool (1bil) for their corresponding usages. 1bil LikeCoin was minted in Genesis for migration from Token Sale Pool, Ecosystem Development Pool, Team Pool, while Creators Pool will be processed in future upgrade.
+Following the original [LikeCoin whitepaper](https://like.co/in/likecoin-whitepaper-en.pdf), there will be up to 2bil LikeCoin in the long run. The LikeCoin is assigned to:
+* **Token Sale Pool** - 360,538,485
+* **Ecosystem Development Pool** - 439,461,515
+* **Team Pool** - 200mil
+* **Creators Pool** - 1bil
+
+for their corresponding usages. 1bil _LikeCoin_ was minted in Genesis for migration from **Token Sale Pool**, **Ecosystem Development Pool**, **Team Pool**, while **Creators Pool** will be processed in future upgrade.
 
 ### Migration
 As Liker Land starts to operate, tentatively set on Dec 2 2019, LikeCoin will replace LikeCoin ERC-20 as the official token in Liker Land, which means content creators will be rewarded in LikeCoin. The 1bil LikeCoin at Genesis was stored in a migration pool and the only way to unlock a certain amount of LikeCoin is to migrate the same amount of LikeCoin ERC-20, on a 1:1 basis. A migration page will be provided for Likers. LikeCoin ERC-20, however, can still be kept and traded on Liquid for Bitcoin and Ethereum.
