@@ -49,32 +49,34 @@ _LikeCoin chain_ *FoTan*, which incorporates advanced features such as _Internat
 ### Validator
 Operates a set of servers 24x7 to validate all transactions of Likers, including token transfers, content publishing, voting and etc. A validator on LikeCoin chain is both a bank and a senator in Liker Land.
 
-To start with, validators of LikeCoin chain include (National Taipei University of Technology)[https://www.ntut.edu.tw/], (Forbole)[https://www.forbole.com/], The Standnews, Culture and Media Education Foundation, Hong Kong Creative Open Technology Association, Matters Lab, GLOs, Enyk Security, UDomain and OurSky.
+To start with, validators of LikeCoin chain include [National Taipei University of Technology](https://www.ntut.edu.tw/), [Forbole](https://www.forbole.com/), [The Standnews](https://www.thestandnews.com/), [Culture and Media Education Foundation](https://www.cmef.org.hk/eng), [Hong Kong Creative Open Technology Association](https://cota.hk/), [Matters Lab](https://matters.news/), [GLOs](https://simonshen.blog/), [Enyk Security](https://enyk.io/), [UDomain](https://www.udomain.com/zh/main/index.php) and [OurSky](https://oursky.com/).
 
 ## Mechanism
 ### Token issuance
-When LikeCoin was first introduced in 2017, it was an “ERC-20 token” issued on Ethereum blockchain. To distinguish from the new standard used in Liker Land, the legacy token will be stated explicitly as LikeCoin ERC-20 while the new token referred as LikeCoin token or simply LikeCoin.
+When _LikeCoin_ was first introduced in 2017, it was an “ERC-20 token” issued on Ethereum blockchain. To distinguish from the new standard used in Liker Land, the legacy token will be stated explicitly as LikeCoin ERC-20 while the new token referred as LikeCoin token or simply LikeCoin.
+
 Following the original LikeCoin whitepaper, there will be up to 2bil LikeCoin in the long run. The LikeCoin is assigned to Token Sale Pool (360,538,485), Ecosystem Development Pool (439,461,515), Team Pool (200mil), and Creators Pool (1bil) for their corresponding usages. 1bil LikeCoin was minted in Genesis for migration from Token Sale Pool, Ecosystem Development Pool, Team Pool, while Creators Pool will be processed in future upgrade.
 
 ### Migration
 As Liker Land starts to operate, tentatively set on Dec 2 2019, LikeCoin will replace LikeCoin ERC-20 as the official token in Liker Land, which means content creators will be rewarded in LikeCoin. The 1bil LikeCoin at Genesis was stored in a migration pool and the only way to unlock a certain amount of LikeCoin is to migrate the same amount of LikeCoin ERC-20, on a 1:1 basis. A migration page will be provided for Likers. LikeCoin ERC-20, however, can still be kept and traded on Liquid for Bitcoin and Ethereum.
 
-When LikeCoin ERC-20 is migrated to LikeCoin, the former will be burnt on Ethereum, so that the total number of LikeCoin plus LikeCoin ERC-20 in circulation remains unchanged.
+When LikeCoin ERC-20 is migrated to _LikeCoin_, the former will be burnt on Ethereum, so that the total number of LikeCoin plus LikeCoin ERC-20 in circulation remains unchanged.
 
-New LikeCoin will be minted at an inflation rate determined by the validators collectively. The inflation rate was set at 1% at the Genesis of Liker Land. The newly minted LikeCoin is for rewarding validation of transactions (see Validating Transaction below).
+New _LikeCoin_ will be minted at an inflation rate determined by the validators collectively. The inflation rate was set at 1% at the Genesis of _Liker Land_. The newly minted _LikeCoin_ is for rewarding validation of transactions (see Validating Transaction below).
 
 ### Rewarding creativity. Supporting the commons.
-With Liker Land being a community of content creators and lovers, appreciation of and rewarding for creativity is a core value.
+With _Liker Land_ being a community of content creators and lovers, appreciation of and rewarding for creativity is a core value.
 
-In contrast to Like Button of Facebook and other social media, tapping a LikeCoin button — clapping — provides the corresponding creators with tangible rewards. A content can be clapped by a Liker 1–5 times to reflect the degree of appreciation. Each clap represents a vote for the content, helping the creator receive part of the Creators Pool allocated for that day.
+In contrast to Like Button of Facebook and other social media, tapping a _LikeCoin button_ — clapping — provides the corresponding creators with tangible rewards. A content can be clapped by a Liker 1–5 times to reflect the degree of appreciation. Each clap represents a vote for the content, helping the creator receive part of the Creators Pool allocated for that day.
 
-A Civic Liker enjoys higher weighting for her claps, which other than the Creators Pool also distributes all of her own monthly payment to creators on average. LikeCoin button is like an assistant to Likers, helping them micro reward creativity automatically with claps as a signal of appreciation.
+A _Civic Liker_ enjoys higher weighting for her claps, which other than the Creators Pool also distributes all of her own monthly payment to creators on average. _LikeCoin button_ is like an assistant to _Likers_, helping them micro reward creativity automatically with claps as a signal of appreciation.
 
 ### Validating Transaction
-In order to reach consensus in a community, some trusted parties have to record all transactions. In traditional world, this is performed by banks which charges various fees. In Liker Land, peer-to-peer transactions in general takes 5 seconds at extremely low cost. Such a system is realized collectively by validators, endorsed by Likers.
-Endorsement by Likers is reflected by delegation. When a Liker delegates her LikeCoin to a validator, she is trusting its technical ability, knowledge and integrity, and is letting it represent her. Similar to saving in banks, delegated LikeCoin is still owned by the Liker, but it takes 21 days to undelegate and get back the LikeCoin to one’s own wallet.
+In order to reach consensus in a community, some trusted parties have to record all transactions. In traditional world, this is performed by banks which charges various fees. In _Liker Land_, peer-to-peer transactions in general takes 5 seconds at extremely low cost. Such a system is realized collectively by validators, endorsed by _Likers_.
 
-The voting power of a particular validator equals the total amount of LikeCoin delegated to it, since it reflects the level of endorsement it receives from the community. Approximately every 5 seconds, a block is created in LikeCoin chain to record all transactions during the period. Every validator has to agree and sign the block to confirm. If everyone or more than two third of voting power agrees, the block and thus all transactions within it will be confirmed. In this case, all signing validators will be rewarded some newly minted LikeCoin according to their voting power. The newly minted LikeCoin comes from inflation, which is set at 1% at genesis. The rewards are split 50:50 between the validator and the Likers who delegated their LikeCoin.
+Endorsement by _Likers_ is reflected by delegation. When a _Liker_ delegates her _LikeCoin_ to a validator, she is trusting its technical ability, knowledge and integrity, and is letting it represent her. Similar to saving in banks, delegated _LikeCoin_ is still owned by the Liker, but it takes 21 days to undelegate and get back the _LikeCoin_ to one’s own wallet.
+
+The voting power of a particular validator equals the total amount of _LikeCoin_ delegated to it, since it reflects the level of endorsement it receives from the community. Approximately every 5 seconds, a block is created in LikeCoin chain to record all transactions during the period. Every validator has to agree and sign the block to confirm. If everyone or more than two third of voting power agrees, the block and thus all transactions within it will be confirmed. In this case, all signing validators will be rewarded some newly minted _LikeCoin_ according to their voting power. The newly minted _LikeCoin_ comes from inflation, which is set at 1% at genesis. The rewards are split 50:50 between the validator and the _Likers_ who delegated their _LikeCoin_.
 
 If, however, a validator does not perform its duty or act maliciously, there will be penalty:
 
@@ -87,24 +89,24 @@ In both cases, delegated LikeCoin from Likers will be slashed at the same ratio.
 In blockchain jargon, the above mechanism of decentralized consensus is called Byzantine Fault Tolerance (BFT), achieved through Delegated Proof of Stake (DPoS) or more precisely, Bonded Proof of Stake (BPoS).
 
 ## Governance
-As stated in the very beginning, Liker Land is collectively owned and governed by the community. A liquid democracy system is designed and deployed upon Genesis to enable the self governance of Liker Land by all Likers though validators.
+As stated in the very beginning, _Liker Land_ is collectively owned and governed by the community. A liquid democracy system is designed and deployed upon Genesis to enable the self governance of _Liker Land_ by all _Likers_ though validators.
 
 ### Delegation
-When a Liker delegates LikeCoin to a validator, not only does the Liker helps validating transactions in the community and earns rewards, she also endorses the validator to represent her to raise proposals and vote for or against the proposals. This is called liquid democracy. In this aspect, delegation is like voting in a representative democracy society, except even better, a Liker may also decide how much LikeCoin to delegate to reflect the level of endorsement, and may delegate to one or more validators.
+When a _Liker_ delegates _LikeCoin_ to a validator, not only does the Liker helps validating transactions in the community and earns rewards, she also endorses the validator to represent her to raise proposals and vote for or against the proposals. This is called [liquid democracy](https://en.wikipedia.org/wiki/Liquid_democracy). In this aspect, delegation is like voting in a representative democracy society, except even better, a Liker may also decide how much _LikeCoin_ to delegate to reflect the level of endorsement, and may delegate to one or more validators.
 
 ### Raising a proposal
 Every proposal is a change to the current system. After all, it is not very meaningful to pass a proposal that changes nothing. All validators may raise proposals.
 Some aspects of proposals include:
 
-* On technical issues. Such as software updates, new features and other technical changes.
+* On *technical issues*. Such as software updates, new features and other technical changes.
 
-* On economics. Such as increasing or decreasing the inflation rate and minting LikeCoin in Creator Pool to reward creators.
+* On *economics*. Such as increasing or decreasing the inflation rate and minting LikeCoin in Creator Pool to reward creators.
 
-* On media and contents. Such as new ways to reward creativity, measures to combat disinformation, malinformation and infringement of intellectual property right.
+* On *media and contents*. Such as new ways to reward creativity, measures to combat disinformation, malinformation and infringement of intellectual property right.
 
-In order for a proposal to enter the voting period, 1mil LikeCoin has to be deposited within 2 weeks. Instead of having the validator who raised the proposal to deposit all 1mil LikeCoin, the deposit may come from other validators and Likers.
+In order for a proposal to enter the voting period, 1mil _LikeCoin_ has to be deposited within 2 weeks. Instead of having the validator who raised the proposal to deposit all 1mil _LikeCoin_, the deposit may come from other validators and Likers.
 
-In case the proposal receive less than 1mil LikeCoin deposit, the proposal will be abandoned and the deposit goes to the Community Pool, exact use of which determined by other proposals.
+In case the proposal receive less than 1mil _LikeCoin_ deposit, the proposal will be abandoned and the deposit goes to the Community Pool, exact use of which determined by other proposals.
 
 ### Voting
 All validators may then vote during a 2-week voting period. There are four options to every proposal: Yes, No, Abstain and Veto. Veto is to express a “No” so strong that the validator believes the proposal should not be proposed in the first place, and should have its deposit expropriated to Community Pool.
