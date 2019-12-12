@@ -58,8 +58,8 @@ When _LikeCoin_ was first introduced in 2017, it was an “ERC-20 token” issue
 Following the original [LikeCoin whitepaper](https://like.co/in/likecoin-whitepaper-en.pdf), there will be up to 2bil LikeCoin in the long run. The LikeCoin is assigned to:
 * **Token Sale Pool** - 360,538,485
 * **Ecosystem Development Pool** - 439,461,515
-* **Team Pool** - 200mil
-* **Creators Pool** - 1bil
+* **Team Pool** - 200,000,000
+* **Creators Pool** - 1,000,000,000
 
 for their corresponding usages. 1bil _LikeCoin_ was minted in Genesis for migration from **Token Sale Pool**, **Ecosystem Development Pool**, **Team Pool**, while **Creators Pool** will be processed in future upgrade.
 
@@ -104,11 +104,11 @@ When a _Liker_ delegates _LikeCoin_ to a validator, not only does the Liker help
 Every proposal is a change to the current system. After all, it is not very meaningful to pass a proposal that changes nothing. All validators may raise proposals.
 Some aspects of proposals include:
 
-* On *technical issues*. Such as software updates, new features and other technical changes.
+* On **technical issues**. Such as software updates, new features and other technical changes.
 
-* On *economics*. Such as increasing or decreasing the inflation rate and minting LikeCoin in Creator Pool to reward creators.
+* On **economics**. Such as increasing or decreasing the inflation rate and minting LikeCoin in Creator Pool to reward creators.
 
-* On *media and contents*. Such as new ways to reward creativity, measures to combat disinformation, malinformation and infringement of intellectual property right.
+* On **media and contents**. Such as new ways to reward creativity, measures to combat disinformation, malinformation and infringement of intellectual property right.
 
 In order for a proposal to enter the voting period, 1mil _LikeCoin_ has to be deposited within 2 weeks. Instead of having the validator who raised the proposal to deposit all 1mil _LikeCoin_, the deposit may come from other validators and Likers.
 
