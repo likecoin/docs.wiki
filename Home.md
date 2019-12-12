@@ -1,1 +1,1 @@
-Welcome to the dao wiki!
+* [Constitution](https://github.com/likecoin/dao/wiki/Constitution)
