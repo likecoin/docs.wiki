@@ -51,7 +51,7 @@ Operates a set of servers 24x7 to validate all transactions of Likers, including
 
 To start with, validators of LikeCoin chain include (National Taipei University of Technology)[https://www.ntut.edu.tw/], (Forbole)[https://www.forbole.com/], The Standnews, Culture and Media Education Foundation, Hong Kong Creative Open Technology Association, Matters Lab, GLOs, Enyk Security, UDomain and OurSky.
 
-## Mechanism[
+## Mechanism
 ### Token issuance
 When LikeCoin was first introduced in 2017, it was an “ERC-20 token” issued on Ethereum blockchain. To distinguish from the new standard used in Liker Land, the legacy token will be stated explicitly as LikeCoin ERC-20 while the new token referred as LikeCoin token or simply LikeCoin.
 Following the original LikeCoin whitepaper, there will be up to 2bil LikeCoin in the long run. The LikeCoin is assigned to Token Sale Pool (360,538,485), Ecosystem Development Pool (439,461,515), Team Pool (200mil), and Creators Pool (1bil) for their corresponding usages. 1bil LikeCoin was minted in Genesis for migration from Token Sale Pool, Ecosystem Development Pool, Team Pool, while Creators Pool will be processed in future upgrade.
@@ -77,12 +77,14 @@ Endorsement by Likers is reflected by delegation. When a Liker delegates her Lik
 The voting power of a particular validator equals the total amount of LikeCoin delegated to it, since it reflects the level of endorsement it receives from the community. Approximately every 5 seconds, a block is created in LikeCoin chain to record all transactions during the period. Every validator has to agree and sign the block to confirm. If everyone or more than two third of voting power agrees, the block and thus all transactions within it will be confirmed. In this case, all signing validators will be rewarded some newly minted LikeCoin according to their voting power. The newly minted LikeCoin comes from inflation, which is set at 1% at genesis. The rewards are split 50:50 between the validator and the Likers who delegated their LikeCoin.
 
 If, however, a validator does not perform its duty or act maliciously, there will be penalty:
-Unavailability. Offline for more than 95% of times in the previous 10,000 blocks, i.e. the validator participated for fewer than 500 blocks in the previously 10,000 blocks. In this case 0.01% of the delegated LikeCoin will be slashed and the validator be “jailed”, until the validator unjail itself after at least 10 minutes.
 
-Double signing. Validates 2 conflicting blocks at the same time, which is fatal because it allows an amount to be spent twice. In this case, the validator will be permanently removed, and 5% of the delegations will be slashed.
+* **Unavailability.** Offline for more than 95% of times in the previous 10,000 blocks, i.e. the validator participated for fewer than 500 blocks in the previously 10,000 blocks. In this case 0.01% of the delegated LikeCoin will be slashed and the validator be “jailed”, until the validator unjail itself after at least 10 minutes.
+
+* **Double signing.** Validates 2 conflicting blocks at the same time, which is fatal because it allows an amount to be spent twice. In this case, the validator will be permanently removed, and 5% of the delegations will be slashed.
+
 In both cases, delegated LikeCoin from Likers will be slashed at the same ratio. It is important for Likers to delegate only to validators they can trust.
 
-In blockchain jargon, the above mechanism of decentralized consensus is called Byzantine Fault Tolerance (BFT), achieved through Delegated Proof of Stake (DPoS).
+In blockchain jargon, the above mechanism of decentralized consensus is called Byzantine Fault Tolerance (BFT), achieved through Delegated Proof of Stake (DPoS) or more precisely, Bonded Proof of Stake (BPoS).
 
 ## Governance
 As stated in the very beginning, Liker Land is collectively owned and governed by the community. A liquid democracy system is designed and deployed upon Genesis to enable the self governance of Liker Land by all Likers though validators.
